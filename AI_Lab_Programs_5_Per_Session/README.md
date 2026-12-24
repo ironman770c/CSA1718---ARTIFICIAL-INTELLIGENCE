@@ -1,0 +1,13 @@
+# CSA1708 - Artificial Intelligence Lab Programs
+
+This repository contains runnable lab examples arranged into sessions of five programs each.
+
+## Sessions
+\n### Session 01\n- **01_8_puzzle.py** — 8 Puzzle Problem (Python)\n- **02_8_queens.py** — 8 Queen Problem (Python)\n- **03_water_jug.py** — Water Jug Problem (Python)\n- **04_missionaries_cannibals.py** — Missionaries and Cannibals (Python)\n- **05_vacuum_cleaner.py** — Vacuum Cleaner Problem (Python)\n\n### Session 02\n- **06_bfs.py** — Breadth First Search (Python)\n- **07_dfs.py** — Depth First Search (Python)\n- **08_travelling_salesman.py** — Travelling Salesman Problem (Python)\n- **09_a_star.py** — A Star Search (Python)\n- **10_map_coloring.py** — Map Colouring using CSP (Python)\n\n### Session 03\n- **11_tic_tac_toe.py** — Tic Tac Toe (Python)\n- **12_minimax.py** — Minimax Algorithm (Python)\n- **13_alpha_beta.py** — Alpha Beta Pruning (Python)\n- **14_decision_tree.py** — Decision Tree Classification (Python)\n- **15_feed_forward_neural_network.py** — Feed Forward Neural Network (Python)\n\n### Session 04\n- **17_sum_1_to_n.pl** — Sum of Integers from 1 to N (Prolog)\n- **18_name_dob.pl** — Name and Date of Birth Database (Prolog)\n- **19_students_teachers_subjects.pl** — Students Teachers and Subjects (Prolog)\n- **20_planets_database.pl** — Planets Database (Prolog)\n- **21_tower_of_hanoi.py** — Tower of Hanoi (Python)\n\n### Session 05\n- **22_bird_can_fly.pl** — Bird Can Fly or Not (Prolog)\n- **23_family_tree.pl** — Family Tree (Prolog)\n- **24_diet_suggestion.pl** — Diet Suggestion by Disease (Prolog)\n- **25_monkey_banana.pl** — Monkey Banana Problem (Prolog)\n- **26_fruits_colors.pl** — Fruits and Colors Backtracking (Prolog)\n\n### Session 06\n- **27_best_first_search.pl** — Best First Search (Prolog)\n- **28_medical_diagnosis.pl** — Medical Diagnosis (Prolog)\n- **29_forward_chaining.pl** — Forward Chaining (Prolog)\n- **30_backward_chaining.pl** — Backward Chaining (Prolog)\n- **31_pattern_matching.pl** — Pattern Matching (Prolog)\n\n### Session 07\n- **32_count_vowels.pl** — Count Vowels in a String (Prolog)\n
+## Notes
+- The uploaded lab manual numbers the experiments as Program 1–15 and Program 17–32. Program 16 is not present in the supplied PDF, so it has not been invented.
+- Python programs are `.py` files. Prolog programs are `.pl` files and can be run with SWI-Prolog.
+- Program 14 uses `scikit-learn`. Install it with: `pip install scikit-learn`.
+- Run a Python file with: `python filename.py`.
+- Load a Prolog file in SWI-Prolog with: `['filename.pl'].` and then run the query shown in the file.
+- Some examples use small illustrative datasets/rules for lab demonstration.
