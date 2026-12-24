@@ -1,0 +1,83 @@
+CSA17 AI Assignment 1 - Task 3 and Task 4 experiments
+Hyderabad Mohammed Nawaz (192325060)
+Python 3.12.3 on Linux | seed=192325060 | runs=5 | random goals=20
+
+=== 1,000 states | 1,934 corridors | grid width 31 | preprocessing 2.0 ms ===
+case                    alg found   generated   expanded  frontier    depth      cost optimal    time ms
+start_equals_goal       BFS True            1          0         1        0         0    True      0.005
+start_equals_goal       DFS True            1          0         1        0         0    True      0.007
+start_equals_goal       UCS True            1          0         1        0         0    True      0.007
+reachable_adjacent      BFS True            2          1         1        1         7    True      0.009
+reachable_adjacent      DFS True            2          1         2        1         7    True      0.006
+reachable_adjacent      UCS True           25          6        10        1         7    True      0.016
+reachable_far_corner    BFS True         3502        894        63       25       134   False      0.358
+reachable_far_corner    DFS True         3329        962       441      159       846   False      0.489
+reachable_far_corner    UCS True         3396        866       121       25        84    True      0.889
+unreachable_closed_ward BFS False        3869        999        63                                 0.366
+unreachable_closed_ward DFS False        3869        999       441                                 0.537
+unreachable_closed_ward UCS False        3869        999       121                                 1.004
+average_random_goals    BFS True       1812.5      458.5      50.8     15.8      90.8    2/20      0.194
+average_random_goals    DFS True       1207.8      456.6     291.2    238.2    1257.2    0/20      0.239
+average_random_goals    UCS True       1959.0      496.1      97.1     16.1      59.0   20/20      0.506
+
+=== 10,000 states | 19,798 corridors | grid width 99 | preprocessing 20.1 ms ===
+case                    alg found   generated   expanded  frontier    depth      cost optimal    time ms
+start_equals_goal       BFS True            1          0         1        0         0    True      0.004
+start_equals_goal       DFS True            1          0         1        0         0    True      0.005
+start_equals_goal       UCS True            1          0         1        0         0    True      0.005
+reachable_adjacent      BFS True            2          1         1        1         4    True      0.008
+reachable_adjacent      DFS True            2          1         2        1         4    True      0.006
+reachable_adjacent      UCS True           13          3         8        1         4    True      0.013
+reachable_far_corner    BFS True        39568       9988       200       99       543   False      4.267
+reachable_far_corner    DFS True        37064       9816      3407      723      4065   False      5.620
+reachable_far_corner    UCS True        39503       9969       453       99       291    True     11.156
+unreachable_closed_ward BFS False       39597       9999       200                                 4.207
+unreachable_closed_ward DFS False       39597       9999      3407                                 6.054
+unreachable_closed_ward UCS False       39597       9999       453                                11.307
+average_random_goals    BFS True      25577.5     6419.9     186.1     59.8     328.4    0/20      2.816
+average_random_goals    DFS True      13551.0     4626.7    2440.4   1930.7   10750.8    0/20      2.442
+average_random_goals    UCS True      25632.5     6425.8     399.8     62.9     189.8   20/20      7.282
+
+=== 100,000 states | 199,365 corridors | grid width 316 | preprocessing 229.4 ms ===
+case                    alg found   generated   expanded  frontier    depth      cost optimal    time ms
+start_equals_goal       BFS True            1          0         1        0         0    True      0.007
+start_equals_goal       DFS True            1          0         1        0         0    True      0.008
+start_equals_goal       UCS True            1          0         1        0         0    True      0.008
+reachable_adjacent      BFS True            2          1         1        1         9    True      0.013
+reachable_adjacent      DFS True            2          1         2        1         9    True      0.009
+reachable_adjacent      UCS True           45         11        16        1         9    True      0.031
+reachable_far_corner    BFS True       235643      58941       631      174       997   False     57.602
+reachable_far_corner    DFS True        52576      21143     12803    12802     70854   False     13.340
+reachable_far_corner    UCS True       295603      73918      1543      208       620    True    151.332
+unreachable_closed_ward BFS False      398731      99999       631                                90.391
+unreachable_closed_ward DFS False      398731      99999     31019                                80.766
+unreachable_closed_ward UCS False      398731      99999      1543                               198.796
+average_random_goals    BFS True     247338.9    61917.8     574.2    185.8    1020.2    0/20     50.139
+average_random_goals    DFS True     143102.5    47598.8   21370.0  18824.8  103775.4    0/20     33.493
+average_random_goals    UCS True     248023.2    62067.4    1313.8    197.0     572.8   20/20    120.943
+
+=== 1,000,000 states | 1,997,998 corridors | grid width 999 | preprocessing 2551.6 ms ===
+case                    alg found   generated   expanded  frontier    depth      cost optimal    time ms
+start_equals_goal       BFS True            1          0         1        0         0    True      0.011
+start_equals_goal       DFS True            1          0         1        0         0    True      0.014
+start_equals_goal       UCS True            1          0         1        0         0    True      0.016
+reachable_adjacent      BFS True            2          1         1        1         4    True      0.028
+reachable_adjacent      DFS True            2          1         2        1         4    True      0.019
+reachable_adjacent      UCS True            9          2         6        1         4    True      0.029
+reachable_far_corner    BFS True      3995972     999990      1999      999      5644   False   1101.901
+reachable_far_corner    DFS True       153431      59877     35926    34603    190524   False     55.997
+reachable_far_corner    UCS True      3994773     999674      4840     1009      2820    True   3370.217
+unreachable_closed_ward BFS False     3995997     999999      1999                              1078.139
+unreachable_closed_ward DFS False     3995997     999999    179131                               898.893
+unreachable_closed_ward UCS False     3995997     999999      4840                              2478.602
+average_random_goals    BFS True    2146388.0   536797.9    1633.0    509.4    2829.4    0/20    566.589
+average_random_goals    DFS True    1346111.6   401686.6  118565.8 104329.9  573825.8    0/20    344.967
+average_random_goals    UCS True    2074968.9   518874.8    3637.4    535.2    1521.5   20/20   1387.402
+
+=== Cheap-edge detour: goal is 1 step away, cost 1000 ===
+BFS: expanded=1, generated=3, cost=1000
+DFS: expanded=1001, generated=2002, cost=1000
+UCS: expanded=1001, generated=2002, cost=1000
+
+All routes and reachability answers passed validation.
+Saved results.csv and sample_output.txt
